@@ -27,10 +27,11 @@ bash
 Copy
 Edit
 1. Clone the repo
-   git clone https://github.com/yourusername/connect4-game.git
+   git clone https://github.com/survepallikarthik/connect-4-game.git
 
 2. Navigate to the folder
    cd connect4-game
 
 3. Open index.html in your browser
 📸 Screenshot
+
