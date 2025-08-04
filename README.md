@@ -35,3 +35,4 @@ Edit
 3. Open index.html in your browser
 📸 Screenshot
 
+<img width="1623" height="860" alt="Image" src="https://github.com/user-attachments/assets/cc2b7a59-0931-4d4b-83d5-394cf58833f4" />
